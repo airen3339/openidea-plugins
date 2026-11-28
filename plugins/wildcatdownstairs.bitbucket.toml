@@ -1,0 +1,6 @@
+repository = "https://github.com/wildcatDownstairs/openidea-bitbucket"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/wildcatDownstairs/openidea-bitbucket/releases/download/v0.1.0/wildcatdownstairs.bitbucket-0.1.0.oiplugin"
+sha256 = "c660f262645d33f12f8027499945fdd216e21fae8b3378e99cedde61dd71a2e4"
