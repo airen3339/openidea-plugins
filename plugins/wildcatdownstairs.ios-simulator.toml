@@ -4,3 +4,8 @@ repository = "https://github.com/wildcatDownstairs/openidea-ios-simulator"
 version = "0.1.0"
 package = "https://github.com/wildcatDownstairs/openidea-ios-simulator/releases/download/v0.1.0/wildcatdownstairs.ios-simulator-0.1.0.oiplugin"
 sha256 = "c77d3cd1ec47732aad87a328992f70878425c16de69043119bc29a12493f99bd"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/wildcatDownstairs/openidea-ios-simulator/releases/download/v0.1.1/wildcatdownstairs.ios-simulator-0.1.1.oiplugin"
+sha256 = "52b165a11f521399f24187881fe8d0ea22538aaef1e119cda6fd0bcfeee3f0f0"
