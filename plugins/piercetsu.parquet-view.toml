@@ -3,4 +3,4 @@ repository = "https://github.com/PierceTsu/openidea-parquet-view"
 [[versions]]
 version = "0.1.0"
 package = "https://github.com/PierceTsu/openidea-parquet-view/releases/download/v0.1.0/piercetsu.parquet-view-0.1.0.oiplugin"
-sha256 = "bb50c0a0aacc95b91fbebc9b2185c1f9bc754c47447d7bf5b2a5c2b9afd46df4"
+sha256 = "a36d99401fc8b7b3f770e14946eb8c642fcf8843b7497a5aeb73a3b6bdc6bcd6"
