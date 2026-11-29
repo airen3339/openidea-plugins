@@ -1,0 +1,6 @@
+repository = "https://github.com/wildcatDownstairs/openidea-ios-crashlog"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/wildcatDownstairs/openidea-ios-crashlog/releases/download/v0.1.1/wildcatdownstairs.ios-crashlog-0.1.1.oiplugin"
+sha256 = "a0dc3a149e3f57923509f92defe2e41770a2bf69378c3b9fa4964387e8f8135d"
