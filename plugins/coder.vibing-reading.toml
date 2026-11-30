@@ -3,4 +3,4 @@ repository = "https://github.com/resetmylife/openidea-vibing-reading"
 [[versions]]
 version = "0.7.0"
 package = "https://github.com/resetmylife/openidea-vibing-reading/releases/download/v0.7.0/coder.vibing-reading-0.7.0.oiplugin"
-sha256 = "7fba0a79fc0a650d071edcd3e1535680a5f6185585e25557a974945f4b6f15ec"
+sha256 = "dc7cc4d2494a3f9e3ab5bfc2d520add93ecbad4f972b7e5f49dd54071a734eca"
