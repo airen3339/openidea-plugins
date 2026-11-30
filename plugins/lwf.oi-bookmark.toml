@@ -1,0 +1,6 @@
+repository = "https://github.com/lwfjyjy/oi-bookmark"
+
+[[versions]]
+version = "0.3.14"
+package = "https://github.com/lwfjyjy/oi-bookmark/releases/download/v0.3.14/lwf.oi-bookmark-0.3.14.oiplugin"
+sha256 = "ca4be735c6144af910e485510aaed1d9e3a47ee2a03854e5954346e4dab54ceb"
