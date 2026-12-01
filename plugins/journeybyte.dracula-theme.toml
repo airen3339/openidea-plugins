@@ -1,0 +1,6 @@
+repository = "https://github.com/journeybyte/openidea-dracula"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/journeybyte/openidea-dracula/releases/download/v1.0.0/journeybyte.dracula-theme-1.0.0.oiplugin"
+sha256 = "ff2e9c861d52aee7dc3100a29dbcd690c2489d9ddd149cf713f29aa2c62dbbab"
