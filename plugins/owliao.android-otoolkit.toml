@@ -1,0 +1,7 @@
+repository = "https://github.com/owliao/OToolkit"
+suggest = ["app/src/main/AndroidManifest.xml", "src/main/AndroidManifest.xml"]
+
+[[versions]]
+version = "0.5.0"
+package = "https://github.com/owliao/OToolkit/releases/download/v0.5.0/owliao.android-otoolkit-0.5.0.oiplugin"
+sha256 = "169a493789980f54632fe9cc1bc4f9bbe2f9133f31218e798aba0c825916e440"
