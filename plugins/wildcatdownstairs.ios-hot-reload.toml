@@ -1,0 +1,6 @@
+repository = "https://github.com/wildcatDownstairs/openidea-ios-hot-reload"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/wildcatDownstairs/openidea-ios-hot-reload/releases/download/v0.1.0/wildcatdownstairs.ios-hot-reload-0.1.0.oiplugin"
+sha256 = "0c1ae8cb7a7080b96bff8a90e948d9d94b6938945a8374d937e86df23f16b3fc"
