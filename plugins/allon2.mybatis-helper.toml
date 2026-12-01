@@ -15,8 +15,11 @@ package = "https://github.com/allon2/mybatis-helper/releases/download/v0.6.1/all
 sha256 = "572da771026ff7296fe09791ffb6c4385cf0c7632aeac2b7bfbb03f2814c356f"
 
 # 0.7.0 adds the Search Everywhere provider: type `namespace.id` into the
-# search box to jump to the statement's position in the mapper XML.
+# search box to jump to the statement's position in the mapper XML. The v0.7.0
+# release asset was replaced after the registry review: a bare-id query now
+# walks the project's real mapper XMLs instead of the navigation index, so it
+# answers on first use and covers mappers never visited.
 [[versions]]
 version = "0.7.0"
 package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.0/allon2.mybatis-helper-0.7.0.oiplugin"
-sha256 = "9b760eaa774440810a11ae1979d461ac20f742a2fbc76736d147002df4ef1f6c"
+sha256 = "849171eb4d9c3263fb1f2eff5222c36d181c41180512264456f1b7c09cbbb26f"
