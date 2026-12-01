@@ -1,6 +1,0 @@
-repository = "https://github.com/stonelayfork/grep-console"
-
-[[versions]]
-version = "0.1.0"
-package = "https://github.com/stonelayfork/grep-console/releases/download/v0.1.0/codecrew.grep-console.0.1.0.oiplugin"
-sha256 = "96cda0ea1b6483c5d33c7704c0625f1abd014e2d1f9a14fcbf98453900190e99"
