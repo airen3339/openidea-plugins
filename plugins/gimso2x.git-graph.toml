@@ -3,4 +3,4 @@ repository = "https://github.com/gimso2x/openidea-git-graph"
 [[versions]]
 version = "0.1.0"
 package = "https://github.com/gimso2x/openidea-git-graph/releases/download/v0.1.0/gimso2x.git-graph-0.1.0.oiplugin"
-sha256 = "3769148acdc4ba9ca4d81af6eceb5c6bc3cf112aeecd691cf46d1cae987833c5"
+sha256 = "d5fee070f9f9594183bdce45d98b0ae8f1cd1b00ba1aa5374b3195b44bcaf855"
