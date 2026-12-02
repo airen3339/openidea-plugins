@@ -9,4 +9,4 @@ sha256 = "765f805ba38eca34aaf0da9ade1f1b2f95cbc64e319318fb70be44d1fb556a1f"
 [[versions]]
 version = "0.1.2"
 package = "https://github.com/xirf/openidea-flutter/releases/download/v0.1.2/xirf.dart-0.1.2.oiplugin"
-sha256 = "d8399d17c852853cfd29ab307ef7c01e13d5e0945d62c77ba81f0d9d83648818"
+sha256 = "906acc534ec524102f24f4e2c2fd22e21ea937bb53aab55469eab2d8b686a8a3"
