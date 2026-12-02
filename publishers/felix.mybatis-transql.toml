@@ -1,0 +1,11 @@
+# ============================================================
+# ② 插件登记 —— 提 PR 时新建到登记仓库 plugins/ 目录
+# sha256 待 pack 签名包产出后计算替换占位符
+# ============================================================
+
+repository = "https://github.com/do996icu/mybatis-transql"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/do996icu/mybatis-transql/releases/download/v0.1.0/felix.mybatis-transql-0.1.0.oiplugin"
+sha256 = "E89F3C4469A30C05BD238714AA150FF643B13B4ECBC63021C6879654B0506EF6"
