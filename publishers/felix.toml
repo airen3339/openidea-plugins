@@ -1,0 +1,10 @@
+# ============================================================
+# ① 发布者登记 —— 提 PR 时新建到登记仓库 publishers/ 目录
+# 登记仓库：https://github.com/l0ng-ai/openidea-plugins
+# keys 待 CLI 装好后用 keygen 生成公钥替换占位符
+# ============================================================
+
+name = "felix"
+owners = ["do996icu"]
+keys = ["sKnGAqHNXp5MyRVrQpFrbR8lYeam7VfoXIVPrT7BF/k="]
+revoked-keys = []
