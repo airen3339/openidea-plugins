@@ -1,0 +1,7 @@
+repository = "https://github.com/mlqkit/api-endpoints"
+suggest = ["pom.xml", "build.gradle.kts", "build.gradle"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/mlqkit/api-endpoints/releases/download/v0.1.0/mlqk.api-endpoints-0.1.0.oiplugin"
+sha256 = "84fb5b2171a42d52764cf09526d2ad9d7abd47e802bbe7733760050860a0cfa1"
