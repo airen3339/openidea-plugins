@@ -1,0 +1,6 @@
+repository = "https://github.com/hkilimci/openidea-plugins"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/hkilimci/openidea-plugins/releases/download/v0.1.0/azrapps.nuget-packages-0.1.0.oiplugin"
+sha256 = "ba6f58303a44617cb26146aedc2e7657f3463c8a479eb8301ca01d9ea833249b"
