@@ -1,9 +1,9 @@
 repository = "https://github.com/do996icu/mybatis-transql"
 
 [[versions]]
-version = "0.2.0"
-package = "https://github.com/do996icu/mybatis-transql/releases/download/v0.2.0/felix.mybatis-transql-0.2.0.oiplugin"
-sha256 = "86FB3A05AF3800A691459FC7E46B16C7E50217126B6F9D271C1245B56EDC6A06"
+version = "0.2.1"
+package = "https://github.com/do996icu/mybatis-transql/releases/download/v0.2.1/felix.mybatis-transql-0.2.1.oiplugin"
+sha256 = "29FF34977973971A2656F4F6DB177DCE0C9B4CBCFA65D2DCED7E0FD9B1489D80"
 
 [[versions]]
 version = "0.1.1"
