@@ -11,6 +11,6 @@ package = "https://github.com/wildcatDownstairs/openidea-ios-hot-reload/releases
 sha256 = "50b1a0c146289b88e7d2de77010a6b79cb2b17fb7ea121b2f58e620ea7ef1002"
 
 [[versions]]
-version = "0.2.0"
-package = "https://github.com/wildcatDownstairs/openidea-ios-hot-reload/releases/download/v0.2.0/wildcatdownstairs.ios-hot-reload-0.2.0.oiplugin"
-sha256 = "71286e6b1a283c95fdb58e49641180a8d92889c752d0e624635778e12ecde851"
+version = "0.2.1"
+package = "https://github.com/wildcatDownstairs/openidea-ios-hot-reload/releases/download/v0.2.1/wildcatdownstairs.ios-hot-reload-0.2.1.oiplugin"
+sha256 = "bfc7ce6b095993dcdf779cb44901f066c4daefa91d98a8a522a82c23c54dfd63"
