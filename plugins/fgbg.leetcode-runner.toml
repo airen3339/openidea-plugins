@@ -1,0 +1,6 @@
+repository = "https://github.com/xuhuafeifei/leetcode-runner-rust"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/xuhuafeifei/leetcode-runner-rust/releases/download/v0.1.0/fgbg.leetcode-runner-0.1.0.oiplugin"
+sha256 = "a8587765142322e80c1c93c8370c8a98ecd4e1a5b1ce973491da3770ede4fe2e"
