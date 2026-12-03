@@ -2,6 +2,6 @@ repository = "https://github.com/arottoly/openidea-easyapi"
 suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 
 [[versions]]
-version = "0.3.1"
-package = "https://github.com/arottoly/openidea-easyapi/releases/download/v0.3.1/arottoly.easyapi-0.3.1.oiplugin"
-sha256 = "85976c551b687d209568f7ca90c3c37ec821e6870c8489424f9a2a504a62d74a"
+version = "0.3.2"
+package = "https://github.com/arottoly/openidea-easyapi/releases/download/v0.3.2/arottoly.easyapi-0.3.2.oiplugin"
+sha256 = "c4db4de47338335105fe6eec6ded9e541a4549ec985a70bdea257b40cdb87c20"
