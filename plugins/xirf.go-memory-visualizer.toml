@@ -1,0 +1,7 @@
+repository = "https://github.com/xirf/openidea-go-memory-visualizer"
+suggest = ["go.mod"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/xirf/openidea-go-memory-visualizer/releases/download/v0.1.0/xirf.go-memory-visualizer-0.1.0.oiplugin"
+sha256 = "7cc3ea241a0ed0441a3db94a5c0ab00e81a0d76f4630e32e27b3aff6aae46b1e"
