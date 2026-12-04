@@ -1,0 +1,7 @@
+repository = "https://github.com/wanngziyi/openidea-plugin"
+suggest = ["pom.xml"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/wanngziyi/openidea-plugin/releases/download/v0.1.0/aohan.sql-trace-0.1.0.oiplugin"
+sha256 = "8269857a40577d3605f9fa506e9871740ca8e9e8d0e82c7c2ea4e1bbf142d926"
