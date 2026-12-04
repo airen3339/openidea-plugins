@@ -1,0 +1,6 @@
+repository = "https://github.com/jackhb1999/merge"
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/jackhb1999/merge/releases/download/v0.2.0/jackhb1999.merge-0.2.0.oiplugin"
+sha256 = "cfc2e2b0cfe778d2daef7d9ff8e162ed722f5679eb346a7708b596be4908d63c"
