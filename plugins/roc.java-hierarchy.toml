@@ -4,4 +4,4 @@ suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 [[versions]]
 version = "0.1.0"
 package = "https://github.com/roc-cpu/openidea-java-hierarchy/releases/download/v0.1.0/roc.java-hierarchy-0.1.0.oiplugin"
-sha256 = "1a139cf458fca3e7264ecf2d055baf2796c390067c3f6dd1f8835e671c90826c"
+sha256 = "c0b726562f2d8e026a48be90c16a78083ed7c6ea216952958fb191936f47a31f"
