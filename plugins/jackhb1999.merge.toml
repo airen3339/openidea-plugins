@@ -1,6 +1,10 @@
 repository = "https://github.com/jackhb1999/merge"
 
+# 0.2.1 is the first version listed here: it keeps the bytes of the working
+# file when a hunk is staged (a missing final newline stays missing, the CR of
+# a CRLF file survives) and treats `+++` and `---` inside a hunk as content.
+# The 0.2.0 release was never listed: it was withdrawn by the registry review.
 [[versions]]
-version = "0.2.0"
-package = "https://github.com/jackhb1999/merge/releases/download/v0.2.0/jackhb1999.merge-0.2.0.oiplugin"
-sha256 = "cfc2e2b0cfe778d2daef7d9ff8e162ed722f5679eb346a7708b596be4908d63c"
+version = "0.2.1"
+package = "https://github.com/jackhb1999/merge/releases/download/v0.2.1/jackhb1999.merge-0.2.1.oiplugin"
+sha256 = "d401663801387d4a010676eae57ba602a7c25e1bea4b74c7cbc1e76a4dcc7ab6"
