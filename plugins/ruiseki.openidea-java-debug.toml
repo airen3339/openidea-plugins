@@ -1,0 +1,7 @@
+repository = "https://github.com/Shigure-Ruiseki/openidea-java-debug"
+suggest = ["build.gradle", "build.gradle.kts", "settings.gradle", "settings.gradle.kts"]
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/Shigure-Ruiseki/openidea-java-debug/releases/download/v1.0.0/ruiseki.openidea-java-debug-1.0.0.oiplugin"
+sha256 = "50173881d8e839ae806c4f47fe1a1b91428ad7f2c607258727b5b7c8a8c56843"
