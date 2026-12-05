@@ -1,0 +1,6 @@
+repository = "https://github.com/ayajirinko/openidea-Exreader"
+
+[[versions]]
+version = "0.4.4"
+package = "https://github.com/ayajirinko/openidea-Exreader/releases/download/v0.4.4/ayajirinko.exreader-0.4.4.oiplugin"
+sha256 = "706f41d2ddcf8ff93ac8eabeb38440f0c297e7a5e7eb6a60e31e2560b7b87c0a"
