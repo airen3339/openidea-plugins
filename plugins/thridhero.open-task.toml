@@ -1,0 +1,6 @@
+repository = "https://github.com/thridhero/task-board-plugin"
+
+[[versions]]
+version = "0.2.9"
+package = "https://github.com/thridhero/task-board-plugin/releases/download/v0.2.9/thridhero.open-task-0.2.9.oiplugin"
+sha256 = "0413a66001d7dc1f37a60fe724a9272eccbba2e797e39d76e73bbbef2be1da5a"
