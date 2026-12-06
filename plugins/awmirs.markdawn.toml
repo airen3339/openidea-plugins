@@ -1,0 +1,7 @@
+repository = "https://github.com/awmirs/Markdawn"
+suggest = ["README.md", ".mdstyle.toml"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/awmirs/Markdawn/releases/download/v0.1.0/awmirs.markdawn-0.1.0.oiplugin"
+sha256 = "268be5b3cef783a8fc0409cb5dd8926efe255469f973907f2140815d15a930a6"
